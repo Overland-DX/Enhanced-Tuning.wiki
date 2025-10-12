@@ -1,5 +1,9 @@
 # Step-by-step guide to flashing a Headless TEF with STM32CubeProgrammer 
-<br><br>
+<br>
+
+>Warning! Use this guide at your own risk. I am not an expert, but I will share how I did it. I have flashed 1 Headless TEF and 4 Headless TEF Lite with this method myself. But I do not guarantee that it will work for you.
+
+<br><br><br>
 ## Put the Headless TEF into boot mode: 
 ### First-time flashing
 
