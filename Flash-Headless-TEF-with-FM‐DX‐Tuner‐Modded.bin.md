@@ -7,7 +7,7 @@
 ## Put the Headless TEF into boot mode: 
 ### First-time flashing
 
-If this is your first time flashing the Headless TEF, short the BOOT pin to 3.3 V and connect the device via USB.<br>
+If your Headless TEF does not already have the firmware FM-DX-Tuner firmware, then you must short the BOOT pin to 3.3 V and connect the device via USB.<br>
 Then proceed with installation using STM32CubeProgrammer.
 <br><br>
 ### If FM-DX-Tuner firmware is already installed
