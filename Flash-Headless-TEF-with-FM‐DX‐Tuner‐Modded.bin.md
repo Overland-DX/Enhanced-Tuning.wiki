@@ -56,7 +56,7 @@ Now proceed with installation using STM32CubeProgrammer.
 6. Click connect and in FM-DX-Tuner-modded.bin tab, click on the download button:
 <img width="900" height="500" alt="bilde" src="https://github.com/user-attachments/assets/63ae54bd-ca58-474b-a105-e75ef28433d0" />
 <br><br><br>
-7. Reconnect the USB cable to the Headless TEF and it is ready to use.
+7. When it is finished flashing, press disconnect, then reconnect the USB cable to your Headless TEF. You can now use the tuner with the option for BW in AM mode.
 
 
 
