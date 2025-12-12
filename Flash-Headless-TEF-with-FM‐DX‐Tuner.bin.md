@@ -48,13 +48,13 @@ Now proceed with installation using STM32CubeProgrammer.
 3. Run STM32CubeProgrammer and you will see this:
 <img width="900" height="500" alt="bilde" src="https://github.com/user-attachments/assets/66565069-f6dc-4f3b-adf4-b93abbecad04" />
 <br><br>
-4. Click on the open file tab and choose the downloaded file FM-DX-Tuner-modded.bin:
+4. Click on the open file tab and choose the downloaded file FM-DX-Tuner.bin:
 <img width="900" height="500" alt="bilde" src="https://github.com/user-attachments/assets/76b128ec-7708-44c2-9041-bd04c42e024d" />
 <br><br>
 5. Click on UART dropdown and choose USB, Choose port: e.g: USB1 like in my case.
 <img width="900" height="500" alt="bilde" src="https://github.com/user-attachments/assets/840b3e11-6083-436f-a3c6-1cb2db05a414" />
 <br><br>
-6. Click connect and in FM-DX-Tuner-modded.bin tab, click on the download button:
+6. Click connect and in FM-DX-Tuner.bin tab, click on the download button:
 <img width="900" height="500" alt="bilde" src="https://github.com/user-attachments/assets/63ae54bd-ca58-474b-a105-e75ef28433d0" />
 <br><br><br>
 7. When it is finished flashing, press disconnect, then reconnect the USB cable to your Headless TEF. You can now use the tuner with the option for BW in AM mode.
