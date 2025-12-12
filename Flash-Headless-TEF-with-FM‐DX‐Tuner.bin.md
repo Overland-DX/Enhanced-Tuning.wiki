@@ -43,8 +43,8 @@ Now proceed with installation using STM32CubeProgrammer.
 ## Flash firmware FM-DX-Tuner-modded.bin with STM32CubeProgrammer
 
 1. Download and install STM32CubeProgrammer from [here](https://www.st.com/en/development-tools/stm32cubeprog.html)
-2. Download FM-DX-Tuner-modded.bin from [here](https://odx.fmdx.no/downloads/FM-DX-Tuner-modded.bin)
- >*Latest version of FM-DX-Tuner (12.10.2025) modded for BW in AM mode by amateuraudiodude.
+2. Download FM-DX-Tuner.bin from [here](https://odx.fmdx.no/downloads/FM-DX-Tuner.bin)
+ >*Latest version of FM-DX-Tuner (07.12.2025) by kkonradpl.
 3. Run STM32CubeProgrammer and you will see this:
 <img width="900" height="500" alt="bilde" src="https://github.com/user-attachments/assets/66565069-f6dc-4f3b-adf4-b93abbecad04" />
 <br><br>
