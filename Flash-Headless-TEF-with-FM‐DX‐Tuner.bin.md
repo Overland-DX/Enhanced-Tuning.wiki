@@ -43,7 +43,7 @@ Now proceed with installation using STM32CubeProgrammer.
 ## Flash firmware FM-DX-Tuner.bin with STM32CubeProgrammer
 
 1. Download and install STM32CubeProgrammer from [here](https://www.st.com/en/development-tools/stm32cubeprog.html)
-2. Download FM-DX-Tuner.bin from [here](https://odx.fmdx.no/downloads/download.php?token=943db534b2668be16c469266654fbb73)
+2. Download FM-DX-Tuner.bin from [here](https://odx.fmdx.no/downloads/download.php?token=c290770c7fa21c5382c77f03f26757ba)
  >*Latest modded version of [FM-DX-Tuner](https://github.com/kkonradpl/FM-DX-Tuner) (03.10.2026) by kkonradpl.
 3. Run STM32CubeProgrammer and you will see this:
 <img width="900" height="500" alt="bilde" src="https://github.com/user-attachments/assets/66565069-f6dc-4f3b-adf4-b93abbecad04" />
